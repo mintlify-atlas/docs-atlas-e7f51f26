@@ -1,0 +1,58 @@
+---
+title: "Development setup"
+description: "Set up a local development environment to build and test changes to the extension."
+---
+
+<Note>
+  There is no build step. The extension runs directly from source files, so any changes you make are reflected immediately after reloading the extension in Chrome.
+</Note>
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Manifest version | Chrome Manifest v3 |
+| UI | HTML, Bootstrap 5, jQuery 3.6.0 |
+| Extension APIs | `chrome.storage.sync`, `chrome.contextMenus`, `chrome.runtime` messaging |
+| Dependencies | Vendored — `bootstrap.min.css`, `bootstrap.bundle.min.js`, `jquery-3.6.0.min.js` |
+| Build step | None |
+
+## Setup steps
+
+<Steps>
+  <Step title="Clone the repository">
+    ```bash
+    git clone https://github.com/absurdfounder/Personalized-Cover-Letter-Generator.git
+    cd Personalized-Cover-Letter-Generator
+    ```
+  </Step>
+
+  <Step title="Open the Chrome Extensions page">
+    Navigate to `chrome://extensions` in Chrome.
+  </Step>
+
+  <Step title="Enable Developer mode">
+    Toggle "Developer mode" in the top-right corner of the Extensions page.
+  </Step>
+
+  <Step title="Load the unpacked extension">
+    Click "Load unpacked" and select the cloned repository folder.
+  </Step>
+
+  <Step title="Make your changes">
+    Edit the source files directly. The main files to know:
+
+    - `popup.html` — Extension UI markup and styles (Bootstrap 5, jQuery)
+    - `popup.js` — UI logic, form handling, AI request via AJAX, result display, `chrome.storage.sync` read/write
+    - `background.js` — Service worker: context menu registration, nonce generation, `chrome.runtime` message handling
+    - `manifest.json` — Extension metadata, permissions, and service worker registration
+  </Step>
+
+  <Step title="Reload the extension">
+    After making changes, go back to `chrome://extensions` and click the reload icon on the Hustle AI extension card.
+  </Step>
+</Steps>
+
+<Tip>
+  Use Chrome DevTools to debug the extension. Right-click the extension popup and choose "Inspect" to open DevTools for `popup.html` and `popup.js`. To debug the service worker (`background.js`), go to `chrome://extensions` and click the "Service worker" link on the Hustle AI extension card.
+</Tip>

@@ -1,0 +1,38 @@
+---
+title: "Saved details"
+description: "Fill in your profile once and reuse it across every job application."
+---
+
+The **Saved Details** section is a collapsible accordion at the top of the extension. It stores information about you that stays the same across job applications — your background, experience, education, preferences, and writing style. You only need to fill it in once.
+
+Every time you open the extension, these fields are pre-populated automatically so you can jump straight to entering job-specific details and generating your letter.
+
+<Note>
+  All saved details fields are stored using `chrome.storage.sync`. Your data persists across browser sessions and syncs between devices where you are signed into Chrome with the same account.
+</Note>
+
+## Fields
+
+<ParamField path="about-me" type="string">
+  A short personal bio. Describe who you are, your professional background, areas of expertise, and what motivates you. This gives the AI a foundation for crafting an intro that sounds like you.
+</ParamField>
+
+<ParamField path="experiences-contributions" type="string">
+  A summary of your past roles, notable projects, key achievements, and the impact you have had. Include specifics — teams you led, products you shipped, results you delivered — so the AI can draw on real accomplishments rather than generic claims.
+</ParamField>
+
+<ParamField path="certificates-education" type="string">
+  Your degrees, certifications, bootcamps, and any relevant coursework. List both formal credentials and self-directed learning that demonstrates expertise in your field.
+</ParamField>
+
+<ParamField path="cant-do-dont-want" type="string">
+  Anything you want to explicitly exclude from the generated letter. This can include constraints like inability to relocate, technologies you no longer want to work with, working arrangements you cannot accept, or roles you are not interested in. The AI will avoid mentioning or implying these.
+</ParamField>
+
+<ParamField path="cover-letter-samples" type="string">
+  One or two of your past cover letters. The AI reads these to understand your sentence structure, tone, level of formality, and how you present yourself — then mirrors that style in the generated output.
+</ParamField>
+
+<Tip>
+  The more specific and personal your cover letter samples, the more closely the AI will reflect your authentic voice. Generic or template-style samples produce generic output. Paste letters that you were genuinely proud of.
+</Tip>

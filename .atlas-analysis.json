@@ -1,0 +1,57 @@
+{
+  "projectType": "frontend",
+  "projectName": "Hustle AI - Cover Letter Generator",
+  "projectDescription": "An open-source Chrome extension that uses AI to generate personalized cover letters based on your profile, experiences, and job details.",
+  "theme": "almond",
+  "primaryColor": "#ed943b",
+  "lightColor": "#26a1b1",
+  "darkColor": "#d4e1e9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Using the Extension",
+            "pages": [
+              "guides/saved-details",
+              "guides/generating-cover-letters",
+              "guides/exporting-results"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "contributing/overview",
+              "contributing/development-setup"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered personalized cover letter generation",
+    "Persistent saved profile details (synced via Chrome storage)",
+    "Built-in cover letter sample/template support",
+    "One-click copy and export as .txt",
+    "Context menu integration for quick access",
+    "No account required — works directly in the browser"
+  ],
+  "publicApiSurface": [
+    "popup.html — Extension UI entry point",
+    "popup.js — UI logic: form handling, AI request, result display",
+    "background.js — Service worker: context menu, nonce generation, message handling",
+    "manifest.json — Chrome extension manifest v3 configuration",
+    "chrome.storage.sync — Persists user profile fields and last generated result",
+    "POST https://botbase-cors-server.onrender.com/https://chatgpt-b7ep.onrender.com/get_response — AI generation endpoint"
+  ]
+}

@@ -1,0 +1,45 @@
+---
+title: "Generating cover letters"
+description: "Enter job details and let the AI craft a personalized cover letter for any role."
+---
+
+The extension combines your saved profile with the specifics of the job you are applying for, then sends everything to the Hustle AI backend to generate a tailored cover letter. The result appears directly inside the extension.
+
+## How to generate a cover letter
+
+<Steps>
+  <Step title="Open the extension">
+    Click the Hustle AI icon in your Chrome toolbar to open the popup. You can also right-click anywhere on a webpage and select **Generate Personalized Cover Letter** to open the extension in a new tab.
+  </Step>
+  <Step title="Confirm your saved details are filled in">
+    Expand the **Saved Details** accordion and verify that your profile fields are populated. If this is your first time, fill them in now. See [Saved details](/guides/saved-details) for a description of each field.
+  </Step>
+  <Step title="Fill in the job details">
+    In the **Job Details** section, enter the following:
+    - **Job position** — The title of the role you are applying for.
+    - **Company name** — The name of the company or organization.
+    - **Stuff they want from you** — Paste or summarize the key requirements, skills, and qualities mentioned in the job posting.
+  </Step>
+  <Step title="Click Generate Personalized Cover Letter">
+    Press the **Generate Personalized Cover Letter** button. A progress bar animates to indicate the AI is processing your request.
+  </Step>
+  <Step title="Review the result">
+    Once generation is complete, the cover letter appears in the **Result** section at the bottom of the extension. From there you can copy it to your clipboard or download it as a file.
+  </Step>
+</Steps>
+
+## What the AI receives
+
+The AI prompt includes all of your saved profile fields alongside the job details you entered. The instruction to the model explicitly asks for a letter that incorporates your personal story and is not narrowly focused on technical skills alone — the goal is a letter that reads as genuinely human.
+
+<Note>
+  Job details — position, company name, and requirements — are saved to `chrome.storage.sync` alongside your profile fields. They will be pre-filled the next time you open the extension.
+</Note>
+
+<Warning>
+  Generating a cover letter requires an active internet connection. The request is sent to the Hustle AI backend. If you are offline or the server is unreachable, generation will fail.
+</Warning>
+
+<Tip>
+  Right-clicking anywhere on a job listing page and selecting **Generate Personalized Cover Letter** opens the extension in a full browser tab. This gives you more room to work and makes it easy to reference the job posting while reviewing your result.
+</Tip>

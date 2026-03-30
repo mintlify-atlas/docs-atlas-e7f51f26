@@ -1,0 +1,56 @@
+---
+title: "Installation"
+description: "Install the Hustle AI Cover Letter Generator Chrome extension from the Chrome Web Store or load it manually in developer mode."
+---
+
+<Tabs>
+  <Tab title="Chrome Web Store">
+    The Chrome Web Store is the recommended path for most users. No developer tools or technical setup required.
+
+    <Steps>
+      <Step title="Open the extension listing">
+        Go to the [Hustle AI Cover Letter Generator](https://chrome.google.com/webstore/detail/hustle-ai-cover-letter-ge/dgjdbchfennehcpmeappmefbbofdlaab) page on the Chrome Web Store.
+      </Step>
+      <Step title="Add to Chrome">
+        Click **Add to Chrome**, then click **Add extension** in the confirmation dialog.
+      </Step>
+      <Step title="Open the extension">
+        Once installed, click the Hustle AI icon in your Chrome toolbar to open the popup UI.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Developer Mode">
+    Use this path if you want to contribute to the extension or run a local build.
+
+    <Steps>
+      <Step title="Clone the repository">
+        ```bash
+        git clone https://github.com/absurdfounder/Personalized-Cover-Letter-Generator.git
+        ```
+      </Step>
+      <Step title="Open Chrome extensions">
+        Navigate to `chrome://extensions` in your browser.
+      </Step>
+      <Step title="Enable developer mode">
+        Toggle **Developer mode** on using the switch in the top-right corner of the page.
+      </Step>
+      <Step title="Load the unpacked extension">
+        Click **Load unpacked** and select the cloned repository folder.
+      </Step>
+      <Step title="Open the extension">
+        Click the Hustle AI icon in your Chrome toolbar to open the popup UI.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+## Permissions
+
+The extension requests the following permissions when installed:
+
+| Permission | Purpose |
+|---|---|
+| `storage` | Saves your profile details and last generated cover letter across sessions using Chrome's sync storage |
+| `contextMenus` | Adds a **Generate Personalized Cover Letter** option to the right-click context menu |
+| `https://botbase-cors-server.onrender.com/` | CORS proxy used to reach the AI backend |
+| `https://chatgpt-b7ep.onrender.com/` | AI backend that generates the cover letter text |

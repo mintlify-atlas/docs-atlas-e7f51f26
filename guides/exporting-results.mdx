@@ -1,0 +1,23 @@
+---
+title: "Exporting results"
+description: "Copy your generated cover letter to the clipboard or download it as a text file."
+---
+
+After a cover letter has been generated, the **Result** section displays the full text. Two buttons let you get that text out of the extension and into wherever you need it.
+
+<CardGroup cols={2}>
+  <Card title="Copy result" icon="clipboard">
+    Copies the entire cover letter to your clipboard using the browser's native clipboard API. Paste it directly into a job application form, an email, Google Docs, or any other editor.
+  </Card>
+  <Card title="Export as .txt" icon="file-text">
+    Downloads the cover letter as a plain-text file named `coverletter.txt`. The file is created as a `Blob` entirely in your browser — nothing is uploaded to a server during export.
+  </Card>
+</CardGroup>
+
+## Persisted result
+
+The last generated cover letter is saved to `chrome.storage.sync`. If you close the extension and reopen it later, the result reappears automatically — you do not need to regenerate to access a letter you already produced.
+
+<Tip>
+  Before submitting, read through the generated letter and make any edits that feel necessary. AI output is a strong, personalized starting point, but a quick personal review — adjusting a phrase, adding a detail, or tightening the closing — will make it fully yours.
+</Tip>
